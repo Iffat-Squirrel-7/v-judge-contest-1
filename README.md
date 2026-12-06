@@ -7,3 +7,6 @@ Problem-A
 Problem-B
 
 <img width="676" height="173" alt="Screenshot 2026-12-06 111116" src="https://github.com/user-attachments/assets/59c67683-efdc-4df9-ae00-869810253e94" />
+
+
+<img width="863" height="256" alt="image" src="https://github.com/user-attachments/assets/de84b336-9c23-404b-8867-45764ade4f2c" />
